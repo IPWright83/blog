@@ -16,6 +16,14 @@ By adding in some simple animations we can transition the data between 2 states.
 
 ![Image](https://github.com/user-attachments/assets/b311a74f-a582-47e2-8703-0f0233a0b283)
 
+## Animation for filtering changes
+
+If you need to change how the data is being presented then the same principles apply. It's better to try and retain the context in the users head, rather than present them with a whole new chart to understand. Doing so can save a significant amount of effort from the user. Without animations they have to orientate themselves around the new presentation and re-understand what they're looking at, and how it relates to what they were looking at before. Compare for example these 2 images, one without and one with animations.
+
+![Image](https://github.com/user-attachments/assets/4587bbac-e115-4b0c-a5eb-85a7f9fd563b)
+
+![Image](https://github.com/user-attachments/assets/020f3cff-4a6a-4ab0-bc1e-751f3e0527a4)
+
 ## Bad animations
 
 ### Wrong animations
@@ -41,5 +49,7 @@ It is much better to slow everything down, and if neccessary chain the animation
 ## Conclusion
 
 Animations in charts can be incredbily useful, especially for frequently updating or live data where you want to convey the meaning and values of changes in the data. But keep any animations relevant to convey that meaning, they should have a purpose and not be added in arbitrarily. Additionally where possible you should respect accessiblity, taking into account reduced motion preferences to ensure all your audience can read your visualisations clearly.
+
+If an animation doesn’t help the viewer track change, it’s noise.
 
 
